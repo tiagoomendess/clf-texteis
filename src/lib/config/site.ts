@@ -10,8 +10,8 @@ export const SITE = {
 		countryCode: 'PT'
 	},
 	geo: {
-		lat: 41.5345,
-		lng: -8.6167
+		lat: 41.576243,
+		lng: -8.628573
 	},
 	contacts: {
 		general: {

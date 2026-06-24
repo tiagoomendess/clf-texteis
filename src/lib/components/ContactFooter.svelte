@@ -8,9 +8,7 @@
 	let { locale }: { locale: Locale } = $props();
 	const t = $derived(getT(locale));
 
-	const mapUrl = `https://maps.google.com/?q=${encodeURIComponent(
-		`${SITE.address.street}, ${SITE.address.postal} ${SITE.address.city}, ${SITE.address.region}, ${SITE.address.country}`
-	)}`;
+	const mapUrl = 'https://maps.app.goo.gl/M69ueR3wpUDuJTka9';
 </script>
 
 <footer class="contact-footer">
