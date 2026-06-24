@@ -1,0 +1,11 @@
+# Security headers applied to every page
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  X-XSS-Protection: 1; mode=block
+
+# SvelteKit immutable assets have content-hashed filenames — cache them forever
+/_app/immutable/*
+  Cache-Control: public, max-age=31536000, immutable
