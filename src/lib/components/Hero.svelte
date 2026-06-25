@@ -12,6 +12,9 @@
 	<div class="hero-bg" role="presentation"></div>
 	<!-- Gradient overlay -->
 	<div class="hero-overlay" role="presentation"></div>
+	<!-- Top fade into navy; matches the mobile status-bar theme-color so the
+	     color appears to continue past the top edge of the screen -->
+	<div class="hero-top-fade" role="presentation"></div>
 
 	<div class="hero-content">
 		<!-- Logo in frosted-glass container; swap to <img> alone when PNG with transparency is ready -->
@@ -88,6 +91,18 @@
 			var(--hero-overlay-start) 0%,
 			var(--hero-overlay-end) 100%
 		);
+	}
+
+	/* Solid navy at the very top fading down into the overlay/image.
+	   Same color as the mobile theme-color so the status-bar area blends in. */
+	.hero-top-fade {
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		height: clamp(90px, 18vh, 180px);
+		background: linear-gradient(to bottom, var(--navy) 0%, rgba(0, 2, 45, 0) 100%);
+		pointer-events: none;
 	}
 
 	.hero-content {

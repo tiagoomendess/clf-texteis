@@ -30,7 +30,7 @@ export const SITE = {
 		navy: '#00022D'
 	},
 	images: {
-		logo: '/images/logo.jpeg',
+		logo: '/images/logo.png',
 		outside: '/images/outside.jpeg'
 	}
 } as const;
